@@ -23,9 +23,7 @@ This is a **Command-Line Interface (CLI)** project that demonstrates CRUD operat
 
 ## 🚀 How to Run
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/your-username/student-record-management.git
+ me/student-record-management.git
    cd student-record-management
 Compile the Java file:
 
